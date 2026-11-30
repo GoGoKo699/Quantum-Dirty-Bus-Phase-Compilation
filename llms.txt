@@ -1,0 +1,21 @@
+# Quantum Dirty-Bus Phase Compilation
+
+> Compiles a known dyadic bilinear phase between two quantum data registers using a borrowed bus, with an exact bus-width theorem for basis-preserving interaction passes.
+
+The target phases are determined by an explicit matrix J modulo 2^m. The bus starts in an arbitrary state and returns identically, including correlations with an external reference. If the nonzero Smith invariant orders are 2^e_i with e_i nonincreasing, the minimum width is the sum of the odd-indexed e_i in four alternating passes. With unrestricted pass count the minimum is e_1. Both endpoint statements assume basis-preserving data-controlled bus passes, and the zero matrix needs no bus. Bus width refers to borrowed qubits. Gate counts use known dyadic rotations and the stated connectivity assumptions.
+
+## Read the result
+
+- [Overview](README.md) — Problem, the width–pass separation, example, and navigation.
+- [Scientific account](science/README.md) — Guide to the theorem and its supporting arguments.
+- [Model](science/model.md) — Data registers, dyadic phase matrix, pass model, and reference-complete return.
+- [Construction](science/construction.md) — Smith reduction, paired Weyl registers, and gate resources.
+- [Converse](science/converse.md) — Four-pass lower bound and the determinant bound for arbitrary pass count.
+- [Robustness](science/robustness.md) — Finite-error analysis for sign phases.
+- [Related work](references/RELATED_WORK.md) — Prior qudit-bus loops, Pauli commutation results, and how the mathematical models compare.
+
+## Study and reproduce
+
+- [Learning route](learning/README.md) — One educational anchor and the 30 project milestones.
+- [Watrous bridge](learning/BRIDGE.md) — Relevant textbook sections and a one-qubit worked example.
+- [Verification](verification/README.md) — Exact finite arithmetic checks and their scope.
