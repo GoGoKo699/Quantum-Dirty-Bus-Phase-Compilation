@@ -3,8 +3,10 @@
 Run from the repository root with Python 3.10 or newer. Both programs use only the standard library.
 
 ```sh
-python3 verification/phase_compiler.py --bits 3 --matrix '[[1,0,0],[0,1,0],[0,0,1]]'
-python3 verification/phase_compiler.py --bits 3 --matrix '[[1,0,0],[0,1,0],[0,0,1]]' --reuse-bus
+python3 verification/phase_compiler.py --bits 3 \
+  --matrix '[[1,0,0],[0,1,0],[0,0,1]]'
+python3 verification/phase_compiler.py --bits 3 --reuse-bus \
+  --matrix '[[1,0,0],[0,1,0],[0,0,1]]'
 python3 verification/verify.py
 ```
 
